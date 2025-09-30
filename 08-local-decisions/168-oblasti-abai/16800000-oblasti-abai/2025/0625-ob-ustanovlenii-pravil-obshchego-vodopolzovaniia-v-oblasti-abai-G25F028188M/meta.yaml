@@ -23,3 +23,12 @@ version_date:
 source:
   kaz: https://zan.gov.kz/client/#!/doc/211639/kaz/25.06.2025
   rus: https://zan.gov.kz/client/#!/doc/211639/rus/25.06.2025
+repealed_on: 2025-10-14
+repealed_by:
+  code: '215037'
+  key: G25F030200M
+  requisite: Решение маслихата области Абай от 30 сентября 2025 года № 30/200-VIII
+  title:
+    rus: Об утверждении правил общего водопользования в области Абай
+    kaz: Абай облысында ортақ су пайдалану қағидаларын бекіту туралы
+  link: https://zan.gov.kz/client/#!/doc/215037/rus
