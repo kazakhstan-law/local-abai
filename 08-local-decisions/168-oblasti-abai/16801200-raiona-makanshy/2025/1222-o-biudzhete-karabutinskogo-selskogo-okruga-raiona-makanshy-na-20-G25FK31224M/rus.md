@@ -6,13 +6,13 @@
 
 <a id="para_1"></a>
 
-1. Утвердить бюджет Карабутинского сельского округа района Мақаншы на 2026-2028 годы согласно приложениям 1, 2 и 3 соответственно, в том числе на 2026 год в следующих объемах:
+1. Утвердить бюджет Карабутинского сельского округа района Мақаншы на 2026-2028 годы, согласно приложениям 1, 2 и 3, соответственно, в том числе на 2026 год в следующих объемах:
 
    1) доходы – 57 836,0 тысяч теңге:
 
-      налоговые поступления – 12 607,0 тысяч теңге;
+      налоговые поступления –12 607,0 тысяч теңге;
 
-      неналоговые поступления - 0,0 тысяч теңге;
+      неналоговые поступления – 0,0 тысяч теңге;
 
       поступления от продажи основного капитала - 0,0 тысяч теңге;
 
@@ -34,7 +34,7 @@
 
    5) дефицит (профицит) бюджета – -549,0 тысяч теңге;
 
-   6) ненефтяной дефицит ( профицит) бюджета – 549,0 тысяч теңге;
+   6) ненефтяной дефицит (профицит) бюджета-549,0 тысяч теңге;
 
    7) финансирование дефицита (использование профицита) бюджета – 549,0 тысяч теңге:
 
@@ -42,9 +42,9 @@
 
    погашение займов - 0,0 тысяч теңге;
 
-   используемые остатки бюджетных средств – 549,0 тысяч теңге.
+   используемые остатки бюджетных средств – 549,0 тысяч теңге;
 
-   > *Сноска. Пункт 1 в редакции решений маслихата района Мақаншы области Абай от 24.04.2026 № 37-251/VIII (вводится в действие с 01.01.2026); от 29.09.2026 № 43-300/VIII (вводится в действие с 01.01.2026).*
+   > *Сноска. Пункт 1 в редакции решений маслихата района Мақаншы области Абай от 24.04.2026 № 37-251/VIII (вводится в действие с 01.01.2026); от 29.09.2026 № 43-300/VIII (вводится в действие с 01.01.2026); от 11.12.2026 № 2-13/IX (вводится в действие с 01.01.2026).*
 
 <a id="para_2"></a>
 
@@ -55,614 +55,609 @@
 **Б. Биболов**
 
 > *Приложение 1*  
-> *к решению маслихата*  
-> *района Мақаншы*  
+> *к решению маслихата района Мақаншы*  
 > *от 22 декабря 2025 года*  
 > *№ 31-224/VIII*
 
 ## Бюджет Карабутинского сельского округа района Мақаншы на 2026 год
 
-> *Сноска. Приложение 1 в редакции решений маслихата района Мақаншы области Абай от 24.04.2026 № 37-251/VIII (вводится в действие с 01.01.2026); от 29.09.2026 № 43-300/VIII (вводится в действие с 01.01.2026).*
+> *Сноска. Приложение 1 в редакции решений маслихата района Мақаншы области Абай от 24.04.2026 № 37-251/VIII (вводится в действие с 01.01.2026); от 29.09.2026 № 43-300/VIII (вводится в действие с 01.01.2026); от 11.12.2026 № 2-13/IX (вводится в действие с 01.01.2026).*
 
 <table>
 <tr>
-<td colspan="11">Категория</td>
-<td rowspan="4">Всего доходы (тысяч тенге)</td>
+<td colspan="7">Категория</td>
+<td rowspan="3">Всего доходы (тысяч тенге)</td>
 </tr>
 <tr>
-<td colspan="3"></td>
-<td colspan="8">Класс</td>
+<td></td>
+<td colspan="6">Класс</td>
 </tr>
 <tr>
-<td colspan="3"></td>
+<td></td>
 <td colspan="2"></td>
-<td colspan="6">Подкласс</td>
+<td colspan="4">Подкласс</td>
 </tr>
 <tr>
-<td colspan="3"></td>
+<td></td>
 <td colspan="2"></td>
-<td colspan="3"></td>
-<td colspan="3">Наименование</td>
+<td colspan="2"></td>
+<td colspan="2">Наименование</td>
+<td></td>
 </tr>
 <tr>
-<td colspan="3">1</td>
+<td>1</td>
 <td colspan="2">2</td>
-<td colspan="3">3</td>
-<td colspan="3">4</td>
+<td colspan="2">3</td>
+<td colspan="2">4</td>
 <td>5</td>
 </tr>
 <tr>
-<td colspan="3"></td>
+<td></td>
 <td colspan="2"></td>
-<td colspan="3"></td>
-<td colspan="3">I. Доходы</td>
+<td colspan="2"></td>
+<td colspan="2">I. Доходы</td>
 <td>57 836,0</td>
 </tr>
 <tr>
-<td colspan="3">1</td>
+<td>1</td>
 <td colspan="2"></td>
-<td colspan="3"></td>
-<td colspan="3">Налоговые поступления</td>
+<td colspan="2"></td>
+<td colspan="2">Налоговые поступления</td>
 <td>12 607,0</td>
 </tr>
 <tr>
-<td colspan="3"></td>
+<td></td>
 <td colspan="2">01</td>
-<td colspan="3"></td>
-<td colspan="3">Подоходный налог</td>
-<td>2 763,0</td>
-</tr>
-<tr>
-<td colspan="3"></td>
 <td colspan="2"></td>
-<td colspan="3">2</td>
-<td colspan="3">Индивидуальный подоходный налог</td>
+<td colspan="2">Подоходный налог</td>
 <td>2 763,0</td>
 </tr>
 <tr>
-<td colspan="3"></td>
+<td></td>
+<td colspan="2"></td>
+<td colspan="2">2</td>
+<td colspan="2">Индивидуальный подоходный налог</td>
+<td>2 763,0</td>
+</tr>
+<tr>
+<td></td>
 <td colspan="2">04</td>
-<td colspan="3"></td>
-<td colspan="3">Hалоги на собственность</td>
+<td colspan="2"></td>
+<td colspan="2">Hалоги на собственность</td>
 <td>9 568,0</td>
 </tr>
 <tr>
-<td colspan="3"></td>
+<td></td>
 <td colspan="2"></td>
-<td colspan="3">1</td>
-<td colspan="3">Hалоги на имущество</td>
+<td colspan="2">1</td>
+<td colspan="2">Hалоги на имущество</td>
 <td>196,0</td>
 </tr>
 <tr>
-<td colspan="3"></td>
+<td></td>
 <td colspan="2"></td>
-<td colspan="3">3</td>
-<td colspan="3">Земельный налог</td>
+<td colspan="2">3</td>
+<td colspan="2">Земельный налог</td>
 <td>55,0</td>
 </tr>
 <tr>
-<td colspan="3"></td>
+<td></td>
 <td colspan="2"></td>
-<td colspan="3">4</td>
-<td colspan="3">Hалог на транспортные средства</td>
+<td colspan="2">4</td>
+<td colspan="2">Hалог на транспортные средства</td>
 <td>1 900,0</td>
 </tr>
 <tr>
-<td colspan="3"></td>
+<td></td>
 <td colspan="2"></td>
-<td colspan="3">5</td>
-<td colspan="3">Единый земельный налог</td>
+<td colspan="2">5</td>
+<td colspan="2">Единый земельный налог</td>
 <td>7 417,0</td>
 </tr>
 <tr>
-<td colspan="3"></td>
+<td></td>
 <td colspan="2">05</td>
-<td colspan="3"></td>
-<td colspan="3">Внутренние налоги на товары, работы и услуги</td>
+<td colspan="2"></td>
+<td colspan="2">Внутренние налоги на товары, работы и услуги</td>
 <td>276,0</td>
 </tr>
 <tr>
-<td colspan="3"></td>
+<td></td>
 <td colspan="2"></td>
-<td colspan="3">3</td>
-<td colspan="3">Поступления за использование природных и других ресурсов</td>
+<td colspan="2">3</td>
+<td colspan="2">Поступления за использование природных и других ресурсов</td>
 <td>276,0</td>
 </tr>
 <tr>
-<td colspan="3">2</td>
+<td>2</td>
 <td colspan="2"></td>
-<td colspan="3"></td>
-<td colspan="3">Неналоговые поступления</td>
+<td colspan="2"></td>
+<td colspan="2">Неналоговые поступления</td>
 <td>0,0</td>
 </tr>
 <tr>
-<td colspan="3"></td>
+<td></td>
 <td colspan="2">06</td>
-<td colspan="3"></td>
-<td colspan="3">Прочие неналоговые поступления</td>
-<td>0,0</td>
-</tr>
-<tr>
-<td colspan="3"></td>
 <td colspan="2"></td>
-<td colspan="3">1</td>
-<td colspan="3">Прочие неналоговые поступления</td>
+<td colspan="2">Прочие неналоговые поступления</td>
 <td>0,0</td>
 </tr>
 <tr>
-<td colspan="3">3</td>
+<td></td>
 <td colspan="2"></td>
-<td colspan="3"></td>
-<td colspan="3">Поступления от продажи основного капитала</td>
+<td colspan="2">1</td>
+<td colspan="2">Прочие неналоговые поступления</td>
 <td>0,0</td>
 </tr>
 <tr>
-<td colspan="3"></td>
+<td>3</td>
+<td colspan="2"></td>
+<td colspan="2"></td>
+<td colspan="2">Поступления от продажи основного капитала</td>
+<td>0,0</td>
+</tr>
+<tr>
+<td></td>
 <td colspan="2">01</td>
-<td colspan="3"></td>
-<td colspan="3">Продажа государственного имущества, закрепленного за государственными учреждениями</td>
+<td colspan="2"></td>
+<td colspan="2">Продажа государственного имущества, закрепленного за государственными учреждениями</td>
 <td>0,0</td>
 </tr>
 <tr>
-<td colspan="3"></td>
+<td></td>
 <td colspan="2"></td>
-<td colspan="3">1</td>
-<td colspan="3">Продажа государственного имущества, закрепленного за государственными учреждениями</td>
+<td colspan="2">1</td>
+<td colspan="2">Продажа государственного имущества, закрепленного за государственными учреждениями</td>
 <td>0,0</td>
 </tr>
 <tr>
-<td colspan="3">5</td>
+<td>5</td>
 <td colspan="2"></td>
-<td colspan="3"></td>
-<td colspan="3">Поступления трансфертов</td>
+<td colspan="2"></td>
+<td colspan="2">Поступления трансфертов</td>
 <td>45 229,0</td>
 </tr>
 <tr>
-<td colspan="3"></td>
+<td></td>
 <td colspan="2">02</td>
-<td colspan="3"></td>
-<td colspan="3">Трансферты из вышестоящих органов государственного управления</td>
+<td colspan="2"></td>
+<td colspan="2">Трансферты из вышестоящих органов государственного управления</td>
 <td>45 229,0</td>
 </tr>
 <tr>
-<td></td>
-<td colspan="3"></td>
-<td colspan="2"></td>
-<td colspan="3"></td>
-<td colspan="2"></td>
-<td></td>
+<td colspan="8"></td>
 </tr>
 <tr>
-<td colspan="11">Функциональная группа</td>
+<td colspan="7">Функциональная группа</td>
 <td rowspan="5">Всего затраты (тысяч тенге)</td>
 </tr>
 <tr>
 <td colspan="2"></td>
-<td colspan="9">Функциональная подгруппа</td>
+<td colspan="5">Функциональная подгруппа</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td colspan="2"></td>
-<td colspan="7">Администратор бюджетных программ</td>
+<td colspan="3">Администратор бюджетных программ</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td colspan="2"></td>
-<td colspan="3"></td>
-<td colspan="4">Программа</td>
+<td></td>
+<td colspan="2">Программа</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td colspan="2"></td>
-<td colspan="3"></td>
-<td colspan="3"></td>
+<td></td>
+<td></td>
 <td>Наименование</td>
 </tr>
 <tr>
 <td colspan="2">1</td>
 <td colspan="2">2</td>
-<td colspan="3">3</td>
-<td colspan="3">4</td>
+<td>3</td>
+<td>4</td>
 <td>5</td>
 <td>6</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td colspan="2"></td>
-<td colspan="3"></td>
-<td colspan="3"></td>
+<td></td>
+<td></td>
 <td>II. Затраты</td>
 <td>58 385,0</td>
 </tr>
 <tr>
 <td colspan="2">01</td>
 <td colspan="2"></td>
-<td colspan="3"></td>
-<td colspan="3"></td>
+<td></td>
+<td></td>
 <td>Государственные услуги общего характера</td>
 <td>41 138,0</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td colspan="2">1</td>
-<td colspan="3"></td>
-<td colspan="3"></td>
+<td></td>
+<td></td>
 <td>Представительные, исполнительные и другие органы, выполняющие общие функции государственного управления</td>
 <td>41 138,0</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td colspan="2"></td>
-<td colspan="3">124</td>
-<td colspan="3"></td>
+<td>124</td>
+<td></td>
 <td>Аппарат акима города районного значения, села, поселка, сельского округа</td>
 <td>41 138,0</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td colspan="2"></td>
-<td colspan="3"></td>
-<td colspan="3">001</td>
+<td></td>
+<td>001</td>
 <td>Услуги по обеспечению деятельности акима города районного значения, села, поселка, сельского округа</td>
 <td>41 138,0</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td colspan="2"></td>
-<td colspan="3"></td>
-<td colspan="3">022</td>
+<td></td>
+<td>022</td>
 <td>Капитальные расходы государственного органа</td>
 <td>1 049,0</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td colspan="2"></td>
-<td colspan="3"></td>
-<td colspan="3"></td>
+<td></td>
+<td></td>
 <td>Приобретение машин, оборудования, инструментов, производственного и хозяйственного инвентаря</td>
 <td>1 049,0</td>
 </tr>
 <tr>
 <td colspan="2">07</td>
 <td colspan="2"></td>
-<td colspan="3"></td>
-<td colspan="3"></td>
+<td></td>
+<td></td>
 <td>Жилищно-коммунальное хозяйство</td>
 <td>14 316,0</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td colspan="2">3</td>
-<td colspan="3"></td>
-<td colspan="3"></td>
+<td></td>
+<td></td>
 <td>Благоустройство населенных пунктов</td>
 <td>14 316,0</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td colspan="2"></td>
-<td colspan="3">124</td>
-<td colspan="3"></td>
+<td>124</td>
+<td></td>
 <td>Аппарат акима города районного значения, села, поселка, сельского округа</td>
 <td>14 316,0</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td colspan="2"></td>
-<td colspan="3"></td>
-<td colspan="3">008</td>
+<td></td>
+<td>008</td>
 <td>Освещение улиц в населенных пунктах</td>
 <td>3 574,0</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td colspan="2"></td>
-<td colspan="3"></td>
-<td colspan="3">009</td>
+<td></td>
+<td>009</td>
 <td>Обеспечение санитарии населенных пунктов</td>
 <td>742,0</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td colspan="2"></td>
-<td colspan="3"></td>
-<td colspan="3">011</td>
+<td></td>
+<td>011</td>
 <td>Благоустройство и озеленение населенных пунктов</td>
 <td>10 000,0</td>
 </tr>
 <tr>
 <td colspan="2">12</td>
 <td colspan="2"></td>
-<td colspan="3"></td>
-<td colspan="3"></td>
+<td></td>
+<td></td>
 <td>Транспорт и коммуникации</td>
 <td>2 931,0</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td colspan="2">1</td>
-<td colspan="3"></td>
-<td colspan="3"></td>
+<td></td>
+<td></td>
 <td>Автомобильный транспорт</td>
 <td>2 931,0</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td colspan="2"></td>
-<td colspan="3">124</td>
-<td colspan="3"></td>
+<td>124</td>
+<td></td>
 <td>Аппарат акима города районного значения, села, поселка, сельского округа</td>
 <td>2 931,0</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td colspan="2"></td>
-<td colspan="3"></td>
-<td colspan="3">013</td>
+<td></td>
+<td>013</td>
 <td>Обеспечение функционирования автомобильных дорог в городах районного значения, селах, поселках, сельских округах</td>
 <td>2 931,0</td>
 </tr>
 <tr>
 <td colspan="2">14</td>
 <td colspan="2"></td>
-<td colspan="3"></td>
-<td colspan="3"></td>
+<td></td>
+<td></td>
 <td>Обслуживание долга</td>
 <td>0,0</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td colspan="2">1</td>
-<td colspan="3"></td>
-<td colspan="3"></td>
+<td></td>
+<td></td>
 <td>Обслуживание долга</td>
 <td>0,0</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td colspan="2"></td>
-<td colspan="3">124</td>
-<td colspan="3"></td>
+<td>124</td>
+<td></td>
 <td>Аппарат акима города районного значения, села, поселка, сельского округа</td>
 <td>0,0</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td colspan="2"></td>
-<td colspan="3"></td>
-<td colspan="3">042</td>
+<td></td>
+<td>042</td>
 <td>Обслуживание долга аппарата акима города районного значения, села, поселка, сельского округа по выплате вознаграждений и иных платежей по займам из районного (города областного значения) бюджета</td>
 <td>0,0</td>
 </tr>
 <tr>
 <td colspan="2">15</td>
 <td colspan="2"></td>
-<td colspan="3"></td>
-<td colspan="3"></td>
+<td></td>
+<td></td>
 <td>Трансферты</td>
 <td>0,0</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td colspan="2">1</td>
-<td colspan="3"></td>
-<td colspan="3"></td>
+<td></td>
+<td></td>
 <td>Трансферты</td>
 <td>0,0</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td colspan="2"></td>
-<td colspan="3">124</td>
-<td colspan="3"></td>
+<td>124</td>
+<td></td>
 <td>Аппарат акима города районного значения, села, поселка, сельского округа</td>
 <td>0,0</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td colspan="2"></td>
-<td colspan="3"></td>
-<td colspan="3">043</td>
+<td></td>
+<td>043</td>
 <td>Бюджетные изъятия</td>
 <td>0,0</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td colspan="2"></td>
-<td colspan="3"></td>
-<td colspan="3">048</td>
+<td></td>
+<td>048</td>
 <td>Возврат неиспользованных (недоиспользованных) целевых трансфертов</td>
 <td>0,0</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td colspan="2"></td>
-<td colspan="3"></td>
-<td colspan="3"></td>
+<td></td>
+<td></td>
 <td>III. Чистое бюджетное кредитование</td>
 <td>0,0</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td colspan="2"></td>
-<td colspan="3"></td>
-<td colspan="3"></td>
+<td></td>
+<td></td>
 <td>Бюджетные кредиты</td>
 <td>0,0</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td colspan="2">6</td>
-<td colspan="3"></td>
-<td colspan="3"></td>
+<td></td>
+<td></td>
 <td>Погашение бюджетных кредитов</td>
 <td>0,0</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td colspan="2"></td>
-<td colspan="3">01</td>
-<td colspan="3"></td>
+<td>01</td>
+<td></td>
 <td>Погашение бюджетных кредитов</td>
 <td>0,0</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td colspan="2"></td>
-<td colspan="3"></td>
-<td colspan="3">1</td>
+<td></td>
+<td>1</td>
 <td>Погашение бюджетных кредитов, выданных из государственного бюджета</td>
 <td>0,0</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td colspan="2"></td>
-<td colspan="3"></td>
-<td colspan="3"></td>
+<td></td>
+<td></td>
 <td>IV. Сальдо по операциям с финансовыми активами</td>
 <td>0,0</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td colspan="2"></td>
-<td colspan="3"></td>
-<td colspan="3"></td>
+<td></td>
+<td></td>
 <td>Приобретение финансовых активов</td>
 <td>0,0</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td colspan="2"></td>
-<td colspan="3"></td>
-<td colspan="3"></td>
+<td></td>
+<td></td>
 <td>Поступления от продажи финансовых активов государства</td>
 <td>0,0</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td colspan="2"></td>
-<td colspan="3"></td>
-<td colspan="3"></td>
+<td></td>
+<td></td>
 <td>V. Дефицит (профицит) бюджета</td>
 <td>-549,0</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td colspan="2"></td>
-<td colspan="3"></td>
-<td colspan="3"></td>
-<td>VI.Ненефтяной дефицит (профицит) бюджета</td>
+<td></td>
+<td></td>
+<td>VI. Ненефтяной дефицит (профицит) бюджета</td>
 <td>549,0</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td colspan="2"></td>
-<td colspan="3"></td>
-<td colspan="3"></td>
-<td>VII. Финансирование дефицита (использование профицита) бюджета</td>
+<td></td>
+<td></td>
+<td>VIІ. Финансирование дефицита (использование профицита) бюджета</td>
 <td>549,0</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td colspan="2"></td>
-<td colspan="3"></td>
-<td colspan="3"></td>
+<td></td>
+<td></td>
 <td>Поступления займов</td>
 <td>0,0</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td colspan="2">8</td>
-<td colspan="3"></td>
-<td colspan="3"></td>
+<td></td>
+<td></td>
 <td>Поступления займов</td>
 <td>0,0</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td colspan="2"></td>
-<td colspan="3">01</td>
-<td colspan="3"></td>
+<td>01</td>
+<td></td>
 <td>Внутренние государственные займы</td>
 <td>0,0</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td colspan="2"></td>
-<td colspan="3"></td>
-<td colspan="3">2</td>
+<td></td>
+<td>2</td>
 <td>Договоры займа</td>
 <td>0,0</td>
 </tr>
 <tr>
 <td colspan="2">16</td>
 <td colspan="2"></td>
-<td colspan="3"></td>
-<td colspan="3"></td>
+<td></td>
+<td></td>
 <td>Погашение займов</td>
 <td>0,0</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td colspan="2">1</td>
-<td colspan="3"></td>
-<td colspan="3"></td>
+<td></td>
+<td></td>
 <td>Погашение займов</td>
 <td>0,0</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td colspan="2"></td>
-<td colspan="3">124</td>
-<td colspan="3"></td>
+<td>124</td>
+<td></td>
 <td>Аппарат акима города районного значения, села, поселка, сельского округа</td>
 <td>0,0</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td colspan="2"></td>
-<td colspan="3"></td>
-<td colspan="3">054</td>
+<td></td>
+<td>054</td>
 <td>Возврат, использованных не по целевому назначению кредитов, выданных из районного (города областного значения) бюджета</td>
 <td>0,0</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td colspan="2"></td>
-<td colspan="3"></td>
-<td colspan="3">055</td>
+<td></td>
+<td>055</td>
 <td>Возврат неиспользованных бюджетных кредитов, выданных из районного (города областного значения) бюджета</td>
 <td>0,0</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td colspan="2"></td>
-<td colspan="3"></td>
-<td colspan="3">056</td>
+<td></td>
+<td>056</td>
 <td>Погашение долга аппарата акима города районного значения, села, поселка, сельского округа перед вышестоящим бюджетом</td>
 <td>0,0</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td colspan="2">9</td>
-<td colspan="3"></td>
-<td colspan="3"></td>
+<td></td>
+<td></td>
 <td>Используемые остатки бюджетных средств</td>
 <td>549,0</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td colspan="2"></td>
-<td colspan="3">01</td>
-<td colspan="3"></td>
+<td>01</td>
+<td></td>
 <td>Остатки бюджетных средств</td>
 <td>549,0</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td colspan="2"></td>
-<td colspan="3"></td>
-<td colspan="3">1</td>
+<td></td>
+<td>1</td>
 <td>Свободные остатки бюджетных средств</td>
 <td>549,0</td>
 </tr>
