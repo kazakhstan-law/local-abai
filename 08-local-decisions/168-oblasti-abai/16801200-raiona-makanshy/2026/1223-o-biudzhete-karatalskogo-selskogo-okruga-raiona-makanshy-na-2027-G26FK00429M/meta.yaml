@@ -1,0 +1,25 @@
+key: G26FK00429M
+akn: /akn/kz/act/2026-12-23/G26FK00429M
+act_code: '234608'
+requisite: Решение маслихата района Мақаншы области Абай от 23 декабря 2026 года № 4-29/IX
+title:
+  rus: О бюджете Каратальского сельского округа района Мақаншы на 2027-2029 годы
+  kaz: Мақаншы ауданы Қаратал ауылдық округінің 2027-2029 жылдарға арналған бюджеті туралы
+form: РЕШ
+type_codes:
+- РЕШ
+approved_on: 2026-12-23
+in_force_from: 2027-01-01
+approved_by:
+- '168012000002'
+versions:
+- date: 2026-12-23
+  languages:
+  - kaz
+  - rus
+version_date:
+  kaz: 2026-12-23
+  rus: 2026-12-23
+source:
+  kaz: https://zan.gov.kz/client/#!/doc/234608/kaz/23.12.2026
+  rus: https://zan.gov.kz/client/#!/doc/234608/rus/23.12.2026
